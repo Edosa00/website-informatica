@@ -1,0 +1,63 @@
+#tabellone {
+            display: flex;
+            flex-direction: column;
+            gap: 1px; 
+            background-color: #8b5a2b; 
+            width: fit-content;
+            margin: 20px auto;
+            padding: 5px;
+            border-radius: 4px;
+        }
+
+       
+        .riga {
+            display: flex;
+            gap: 1px;
+        }
+
+      
+        .casella {
+            width: 40px;
+            height: 40px;
+            background-color: #f4d0a4; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            user-select: none;
+           
+        }
+
+        
+        .pedina {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%; 
+            
+        }
+
+      
+        .nera {
+            background-color: #222;
+            border: 1px solid #000;
+        }
+
+       
+        .bianca {
+            background-color: #fff;
+            border: 1px solid #ccc;
+        }
+
+        h1, #stato {
+            text-align: center;
+            font-family: sans-serif;
+        }
+
+        
+        #bottone-riavvia {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }

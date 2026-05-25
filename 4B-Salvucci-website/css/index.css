@@ -1,0 +1,147 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff5f5; 
+    margin: 0;
+    color: #333;
+    display: flex;  
+    min-height: 100vh;  
+    flex-direction: column;
+}
+
+
+#navbar {
+    background-color: #e74c3c; 
+    padding: 15px;             
+    border-radius: 8px;        
+    display: flex;             
+    justify-content: center;   
+    gap: 10px;                 
+}
+
+#navbar a {
+    color: white;            
+    text-decoration: none;     
+    font-weight: bold;
+    padding: 8px 16px;         
+    border-radius: 4px;
+    
+}
+
+
+#navbar a:hover {
+    background-color: #c0392b; 
+}
+
+h1 {
+    text-align: center;
+    color: #78281f;          
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+
+
+.introduzione {
+    text-align: center;      
+    font-size: 18px;
+    color: #5d4037;          
+    max-width: 600px;        
+    margin: 0 auto;
+    flex: 1;
+}
+
+.storia{
+    font-size: 18px;
+    color: #5d4037;          
+    max-width: 600px;
+
+}
+
+
+h2{
+  color: #922b21;           
+    font-family: Arial, sans-serif;
+    font-size: 26px;          
+    margin-top: 20px;         
+    margin-bottom: 15px;
+}
+
+.immagine-destra {
+    width: 600px;            
+    height: auto;             
+    border-radius: 8px;
+}
+.contenitore {
+    display: flex;           
+    align-items: center;     
+    gap: 30px;                
+    margin: 20px; 
+    flex: 1;            
+}
+
+
+.blocco-testo {
+    flex: 1;                 
+}
+
+#footer {
+    background-color: #e74c3c; 
+    color: #ffffff;           
+    padding: 25px 15px;      
+    margin-top: 50px;          
+    border-radius: 8px 8px 0 0; 
+    font-family: Arial, sans-serif;
+}
+
+
+.robe-footer {
+    text-align: center;
+    line-height: 1.6;          
+}
+
+
+.robe-footer p {
+    margin: 6px 0;            
+    font-size: 15px;          
+}
+
+
+.robe-footer .io strong {
+    color: #ffffff;           
+}
+
+#linksito, 
+.robe-footer .contatto a {
+    color: #ffffff;            
+    text-decoration: none;    
+    font-weight: bold;         
+    transition: 0.3s;          
+}
+
+#linksito:hover, 
+.robe-footer .contatto a:hover {
+    color: #ffffff;            
+    text-decoration: underline; 
+}
+
+
+
+.robe-footer {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    gap: 30px;               
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.robe-footer a {
+    color: #ef4444;          
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.robe-footer a:hover {
+    text-decoration: underline; 
+}
